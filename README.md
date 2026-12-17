@@ -46,6 +46,6 @@ print(ray)
 
 My work bridges **Data Engineering** and **Backend Development**, giving me an end-to-end view of how data is generated, ingested, transformed, and consumed.
 
-- **Data Engineering:** Currently focused on ERP data integration and pipeline maintenance on **GCP**, working primarily with **SQL** and **Spark SQL (PySpark)**. Previously built automated Python Data Lake pipelines on **AWS** (EMR, S3, Athena, Lambda, Step Functions), where I still operate as needed for cross-environment data extraction and quality validations.
+- **Data Engineering:** Currently leading the ingestion of client ERP data into a GCP-based data platform, working primarily with SQL and Spark SQL (PySpark) in close alignment with platform and integration teams. Previously built automated Python Data Lake pipelines on AWS (EMR, S3, Athena, Lambda, Step Functions), where I still operate as needed for cross-environment data extraction and quality validations.
 - **Software Engineering & Backend:** Experience building Python REST APIs (**FastAPI**), modeling relational and NoSQL databases (**MongoDB**), applying Clean Architecture and automated testing (**pytest**), and managing PR workflows, deployments, and cloud migrations using **Azure** (Azure DevOps, Azure Functions).
 - **Currently Building:** Reproducible Python and SQL data pipelines plus an end-to-end data platform capstone for the **Data Engineering Zoomcamp (2027 Cohort)**.
